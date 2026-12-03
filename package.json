@@ -29,7 +29,7 @@
   ],
   "license": "AGPL-3.0-only",
   "dependencies": {
-    "@azure/identity": "^4.13.1",
+    "@azure/identity": "^4.14.1",
     "@azure/storage-file-datalake": "^12.29.0",
     "@data-fair/lib-validation": "^1.0.2"
   },
